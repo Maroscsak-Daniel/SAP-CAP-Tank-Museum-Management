@@ -31,3 +31,9 @@ entity Genres : sap.common.CodeList {
       children : Composition of many Genres
                    on children.parent = $self;
 }
+
+entity Tanks : managed {
+  key ID  : Integer;
+  name    : String(111);
+  descr   : String (1111); 
+}

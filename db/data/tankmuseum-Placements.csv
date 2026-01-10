@@ -1,0 +1,5 @@
+ID,tank_ID,location_ID,exhibit_ID,fromDate,toDate,note
+1,1,1,1,2024-01-01,,On display in main hall
+2,2,4,,2023-10-01,,Stored indoors
+3,3,2,,2024-02-15,,Active restoration
+4,1,3,,2023-06-01,2023-12-31,Previously stored outdoors

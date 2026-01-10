@@ -1,0 +1,5 @@
+ID,name,kind,description,parent_ID
+1,Main Hall,HALL,Primary exhibition hall,
+2,Restoration Workshop,WORKSHOP,Maintenance and restoration area,
+3,Outdoor Yard,YARD,External storage area,
+4,Storage Room A,STORAGE,Indoor storage room,1

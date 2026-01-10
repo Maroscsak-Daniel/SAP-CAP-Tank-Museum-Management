@@ -1,0 +1,4 @@
+ID,accessionNo,name,designation,country,manufacturer,status,notes
+1,TM-001,Tiger I,Tiger I Ausf. E,Germany,Henschel,ON_DISPLAY,Operational condition
+2,TM-002,T-34/85,T-34/85,Soviet Union,Factory 183,IN_STORAGE,Awaiting restoration
+3,TM-003,Sherman M4A3,M4A3 Sherman,USA,Fisher Body,UNDER_RESTORATION,Engine overhaul

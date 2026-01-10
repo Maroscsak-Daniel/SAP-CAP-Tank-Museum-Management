@@ -1,0 +1,56 @@
+# =========================
+# Node / CAP
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# CAP generated artifacts
+.gen/
+*.cds.gen.*
+cds-services.json
+
+# =========================
+# Build / dist
+# =========================
+dist/
+build/
+target/
+
+# =========================
+# Local databases
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# SAP / BAS
+# =========================
+.sap/
+.vscode/
+.project
+.classpath
+.settings/
+*.log
+
+# =========================
+# OS / Editor junk
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Cloud / deployment noise
+# =========================
+default-env.json
+.env
+.env.local
+
+# =========================
+# Temporary / backups
+# =========================
+*.tmp
+*.bak
+*~
