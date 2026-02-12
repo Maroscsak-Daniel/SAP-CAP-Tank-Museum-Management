@@ -1,0 +1,21 @@
+ID,tank_ID,method,acquisitionDate,sourcePartner_ID,reference,value,notes
+1,1,DONATION,2022-04-10,7,ACC-2022-001,1800000.00,Donated with partial documentation
+2,2,TRANSFER,2021-09-01,7,ACC-2021-014,900000.00,Transferred from state depot
+3,3,PURCHASE,2023-01-20,2,ACC-2023-007,650000.00,Purchased as restoration candidate
+4,4,TRANSFER,2020-05-12,7,ACC-2020-003,2200000.00,Transferred with spare parts
+5,5,DONATION,2022-11-05,4,ACC-2022-019,950000.00,Donation, display-ready after preservation
+6,6,OTHER,2021-03-14,5,ACC-2021-002,700000.00,Recovered, condition incomplete
+7,7,TRANSFER,2020-10-22,7,ACC-2020-021,1200000.00,Transferred, needs cosmetic work
+8,8,PURCHASE,2023-06-02,1,ACC-2023-020,800000.00,Purchased, interior restoration planned
+9,9,TRANSFER,2019-08-18,7,ACC-2019-011,600000.00,Stored outdoors previously
+10,10,TRANSFER,2018-04-09,7,ACC-2018-005,1500000.00,Transferred, exhibit prepared
+11,11,PURCHASE,2024-01-15,2,ACC-2024-003,2800000.00,Stored, diagnostics pending
+12,12,TRANSFER,2017-09-30,6,ACC-2017-008,1400000.00,Transferred from logistics inventory
+13,13,TRANSFER,2016-06-12,6,ACC-2016-004,1250000.00,Stored indoors
+14,14,TRANSFER,2015-03-25,7,ACC-2015-002,900000.00,Public display planned
+15,15,PURCHASE,2024-02-10,8,ACC-2024-009,1600000.00,Restoration required
+16,16,TRANSFER,2014-11-03,4,ACC-2014-010,1100000.00,Heavy storage
+17,17,TRANSFER,2023-09-15,9,ACC-2023-031,2300000.00,Acquired with archive support
+18,18,TRANSFER,2013-07-19,7,ACC-2013-006,800000.00,Storage only
+19,19,OUTGOING,2023-08-02,10,ACC-2023-040,3200000.00,Prepared for showcase rotation
+20,20,TRANSFER,2024-02-01,12,ACC-2024-012,1200000.00,Documentation-focused acquisition

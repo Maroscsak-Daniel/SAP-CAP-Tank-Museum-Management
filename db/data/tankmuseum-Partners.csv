@@ -1,0 +1,13 @@
+ID,name,type,contactEmail,phone,address
+1,National Military Museum,MUSEUM,nmm@partners.test,+44-20-0000-0001,London, UK
+2,Armored Heritage Foundation,COMPANY,ahf@partners.test,+1-202-000-0002,Arlington, USA
+3,Central War Museum,MUSEUM,cwm@partners.test,+33-1-0000-0003,Paris, France
+4,Royal Armoured Collection,MUSEUM,rac@partners.test,+44-121-000-0004,Birmingham, UK
+5,Ural Historical Society,PRIVATE,uralsoc@partners.test,+7-343-000-0005,Yekaterinburg, Russia
+6,Defense Logistics Agency,GOVERNMENT,dla@partners.test,+1-571-000-0006,Virginia, USA
+7,State Military Depot,GOVERNMENT,dep@partners.test,+40-21-000-0007,Bucharest, Romania
+8,Private Collector: S. Kramer,PRIVATE,skramer@partners.test,+49-30-000-0008,Berlin, Germany
+9,Nexter Archive Office,COMPANY,nexter.archive@partners.test,+33-4-0000-0009,Versailles, France
+10,Mitsubishi Heritage Desk,COMPANY,mhd@partners.test,+81-3-0000-0010,Tokyo, Japan
+11,Hyundai Rotem Support,COMPANY,rotem.support@partners.test,+82-2-0000-0011,Seoul, South Korea
+12,Bofors Historical Unit,COMPANY,bofors.history@partners.test,+46-8-0000-0012,Stockholm, Sweden
