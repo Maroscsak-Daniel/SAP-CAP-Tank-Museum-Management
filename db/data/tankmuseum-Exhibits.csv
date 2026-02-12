@@ -1,2 +1,11 @@
 ID,title,theme,startDate,endDate,location_ID
-1,WWII Heavy Armor,Heavy tanks of World War II,2024-01-01,,1
+1,WWII Heavy Armor,Heavy tanks of World War II,2024-01-01,,2
+2,Allied Armor of WWII,Western Allied armored vehicles 1939-1945,2024-01-01,,2
+3,Soviet Steel,Red Army armored development 1941-1945,2024-01-01,,2
+4,Cold War Confrontation,NATO vs Warsaw Pact armor 1947-1991,2023-06-01,,3
+5,Modern Main Battle Tanks,Post-1990 MBT development,2023-09-01,,4
+6,Interwar Experiments,Armored development between the wars,2022-01-01,2023-12-31,2
+7,World War I Origins,Early tank development 1916-1918,2023-03-01,,2
+8,Tank Destroyers and Assault Guns,Specialized armored fighting vehicles,2024-02-01,,2
+9,Temporary Special Exhibit: Desert Warfare,North African campaign vehicles,2024-05-01,2024-09-30,15
+10,Engineering Innovations in Armor,Technical evolution of armor and firepower,2024-04-01,,3

@@ -1,0 +1,16 @@
+ID,tank_ID,priority,type,status,summary,details,openedBy_ID,assignedTo_ID,dueDate
+1,3,HIGH,RESTORATION,IN_PROGRESS,Engine overhaul,Replace gaskets and rebuild fuel system,1,3,2026-03-15
+2,15,MEDIUM,REPAIR,OPEN,Turret stabilization repair,Diagnose hydraulics and re-calibrate,2,4,2026-02-28
+3,11,MEDIUM,INSPECTION,OPEN,Electronics diagnostics,Check fire control and comms,1,5,2026-02-20
+4,9,LOW,PREVENTIVE,OPEN,Corrosion control,Surface treatment and sealing,2,14,2026-04-01
+5,6,LOW,INSPECTION,DONE,Inventory inspection,Verify missing track links and fittings,1,5,2025-12-20
+6,2,MEDIUM,PREVENTIVE,OPEN,Storage preservation cycle,Desiccants and fluid checks,2,3,2026-02-25
+7,31,HIGH,INSPECTION,DONE,Decommission compliance check,Verify paperwork and safety state,10,11,2023-04-15
+8,10,LOW,PREVENTIVE,IN_PROGRESS,Display readiness check,Clean optics and verify signage,1,12,2026-02-18
+9,22,MEDIUM,REPAIR,DONE,Track tension adjustment,Adjust idlers and inspect pins,2,4,2024-05-20
+10,12,LOW,INSPECTION,DONE,Exhibit safety inspection,Check barriers and fluid leaks,10,8,2025-01-10
+11,18,MEDIUM,REPAIR,OPEN,Track maintenance,Replace worn pads and inspect sprockets,1,3,2026-03-05
+12,33,LOW,INSPECTION,OPEN,Routine inspection,Check suspension and fluids,2,5,2026-03-10
+13,5,MEDIUM,PREVENTIVE,IN_PROGRESS,Display preservation,Paint touch-up and sealant,1,14,2026-03-25
+14,14,LOW,INSPECTION,OPEN,Cold War exhibit inspection,Check signage and safety,2,9,2026-02-22
+15,24,LOW,INSPECTION,OPEN,Transmission inspection,Basic functional check before move,1,4,2026-03-30

@@ -1,0 +1,11 @@
+ID,tank_ID,partner_ID,direction,status,startDate,endDate,agreementRef,insuranceValue,conditions
+1,10,1,OUTGOING,ACTIVE,2025-10-01,,AG-2025-001,1500000.00,Display loan for Cold War anniversary
+2,22,3,OUTGOING,CLOSED,2024-06-01,2024-12-15,AG-2024-014,450000.00,Return in same transport crate
+3,30,9,INCOMING,ACTIVE,2025-09-15,,AG-2025-009,8000000.00,Archive supported exhibit, limited access
+4,19,10,OUTGOING,PLANNED,2026-03-01,2026-06-01,AG-2026-002,3200000.00,Temporary technology showcase
+5,20,12,INCOMING,CLOSED,2024-02-01,2024-07-31,AG-2024-003,1200000.00,Technical documentation exchange
+6,5,4,OUTGOING,ACTIVE,2025-11-10,,AG-2025-021,900000.00,Static display only
+7,7,5,INCOMING,PLANNED,2026-04-01,2026-10-01,AG-2026-011,1100000.00,Condition report required monthly
+8,31,6,INCOMING,CLOSED,2023-01-15,2023-05-15,AG-2023-005,5000000.00,Deactivation paperwork included
+9,29,8,INCOMING,ACTIVE,2025-05-01,,AG-2025-006,650000.00,Desert exhibit support, outdoor allowed
+10,17,2,OUTGOING,CANCELLED,2025-08-01,2025-12-01,AG-2025-015,2300000.00,Cancelled due to transport constraints

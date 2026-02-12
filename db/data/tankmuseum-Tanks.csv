@@ -2,3 +2,35 @@ ID,accessionNo,name,designation,country,manufacturer,status,notes
 1,TM-001,Tiger I,Tiger I Ausf. E,Germany,Henschel,ON_DISPLAY,Operational condition
 2,TM-002,T-34/85,T-34/85,Soviet Union,Factory 183,IN_STORAGE,Awaiting restoration
 3,TM-003,Sherman M4A3,M4A3 Sherman,USA,Fisher Body,UNDER_RESTORATION,Engine overhaul
+4,TM-004,Panther Ausf. G,Panther G,Germany,MAN,ON_DISPLAY,Main hall centerpiece
+5,TM-005,Panzer IV Ausf. H,Panzer IV H,Germany,Krupp-Gruson,ON_DISPLAY,Original paint fragments preserved
+6,TM-006,KV-1 Model 1942,KV-1,Soviet Union,Chelyabinsk Tractor Plant,IN_STORAGE,Spare track links missing
+7,TM-007,IS-2 Model 1944,IS-2,Soviet Union,Uralmash,ON_DISPLAY,Heavy armor exhibit
+8,TM-008,Churchill Mk VII,Churchill VII,United Kingdom,Vauxhall Motors,IN_STORAGE,Interior partially restored
+9,TM-009,Cromwell Mk IV,Cromwell IV,United Kingdom,Birmingham Railway Carriage,IN_STORAGE,Exterior corrosion treatment needed
+10,TM-010,Leopard 1A5,Leopard 1A5,Germany,Krauss-Maffei,ON_DISPLAY,Cold War section
+11,TM-011,Leopard 2A4,Leopard 2A4,Germany,Krauss-Maffei,IN_STORAGE,Awaiting electronics diagnostics
+12,TM-012,M48 Patton,M48A3 Patton,USA,Chrysler Defense,ON_DISPLAY,Vietnam War exhibit
+13,TM-013,M60A1,M60A1 Patton,USA,Chrysler Defense,IN_STORAGE,Stored indoors
+14,TM-014,T-55,T-55,Soviet Union,Uralvagonzavod,ON_DISPLAY,Popular visitor attraction
+15,TM-015,T-72M1,T-72M1,Soviet Union,Uralvagonzavod,UNDER_RESTORATION,Turret stabilization repair
+16,TM-016,Centurion Mk 5,Centurion Mk 5,United Kingdom,Leyland Motors,IN_STORAGE,Awaiting repaint
+17,TM-017,AMX-30,AMX-30B,France,Ateliers de Construction d'Issy-les-Moulineaux,ON_DISPLAY,NATO exhibit
+18,TM-018,Type 59,Type 59,China,Factory 617,IN_STORAGE,Track maintenance required
+19,TM-019,Type 74,Type 74,Japan,Mitsubishi Heavy Industries,ON_DISPLAY,Modernization exhibit
+20,TM-020,Stridsvagn 103,Strv 103C,Sweden,Bofors,ON_DISPLAY,Unique turretless design
+21,TM-021,Char B1 bis,Char B1 bis,France,Renault,IN_STORAGE,Pre-WWII section
+22,TM-022,Renault FT,Renault FT-17,France,Renault,ON_DISPLAY,WWI exhibit centerpiece
+23,TM-023,M4A1 Sherman,M4A1 Sherman,USA,Lima Locomotive Works,IN_STORAGE,Spare hull variant
+24,TM-024,Panzer III Ausf. L,Panzer III L,Germany,Daimler-Benz,IN_STORAGE,Transmission inspection needed
+25,TM-025,StuG III Ausf. G,StuG III G,Germany,Alkett,ON_DISPLAY,Assault gun section
+26,TM-026,Jagdpanther,Jagdpanther,Germany,MIAG,IN_STORAGE,Interior incomplete
+27,TM-027,SU-100,SU-100,Soviet Union,Uralmash,ON_DISPLAY,Tank destroyer section
+28,TM-028,M3 Lee,M3 Lee,USA,Baldwin Locomotive Works,IN_STORAGE,Desert camouflage
+29,TM-029,Matilda II,Matilda II,United Kingdom,Vulcan Foundry,IN_STORAGE,North Africa campaign display
+30,TM-030,Leclerc,Leclerc S2,France,Nexter Systems,ON_DISPLAY,Modern MBT section
+31,TM-031,Abrams M1A1,M1A1 Abrams,USA,General Dynamics,IN_STORAGE,Awaiting decommission clearance
+32,TM-032,T-90,T-90A,Russia,Uralvagonzavod,IN_STORAGE,Contemporary exhibit prep
+33,TM-033,Merkava Mk III,Merkava III,Israel,Israel Military Industries,ON_DISPLAY,Armored doctrine section
+34,TM-034,Type 10,Type 10,Japan,Mitsubishi Heavy Industries,IN_STORAGE,Electronics diagnostics pending
+35,TM-035,K2 Black Panther,K2 Black Panther,South Korea,Hyundai Rotem,ON_DISPLAY,Modern armor showcase

@@ -1,0 +1,21 @@
+ID,partNo,name,category,unitCost,stockQty
+1,ENG-GASK-001,Engine gasket set,Engine,250.00,6
+2,FUEL-LINE-010,Fuel line kit,Fuel,120.00,8
+3,COOL-HOSE-020,Cooling hose set,Cooling,90.00,10
+4,HYD-SEAL-005,Hydraulic seal pack,Hydraulics,40.00,25
+5,TRK-PAD-100,Track pad,Tracks,25.00,120
+6,TRK-PIN-200,Track pin,Tracks,12.00,200
+7,SPROCK-300,Sprocket tooth insert,Tracks,18.00,60
+8,OIL-FLTR-010,Oil filter,Fluids,15.00,40
+9,AIR-FLTR-020,Air filter,Fluids,18.00,35
+10,BATT-12V-100,12V battery,Electrical,110.00,12
+11,CABL-ASSY-050,Cable harness section,Electrical,45.00,30
+12,LAMP-LED-010,Display lighting module,Exhibit,22.00,50
+13,PAINT-DRAB-001,Olive drab paint,Preservation,30.00,25
+14,PAINT-GRAY-002,Armor gray paint,Preservation,30.00,18
+15,SEAL-PRSRV-010,Preservation sealant,Preservation,28.00,40
+16,BOLT-M12-001,Bolt M12 hardware,Hardware,1.20,500
+17,BEARING-040,Bearing set,Suspension,65.00,14
+18,OPT-CLEAN-005,Optics cleaning kit,Optics,12.00,40
+19,COMMS-CONN-010,Comms connector,Electrical,8.00,80
+20,HYD-FLUID-020,Hydraulic fluid,Fluids,20.00,60

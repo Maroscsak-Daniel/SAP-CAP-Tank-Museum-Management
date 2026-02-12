@@ -1,0 +1,16 @@
+ID,fullName,role,email,phone
+1,Andrei Popescu,CURATOR,andrei.popescu@tankmuseum.test,+40-700-000-101
+2,Ioana Marinescu,CURATOR,ioana.marinescu@tankmuseum.test,+40-700-000-102
+3,Mihai Ionescu,MECHANIC,mihai.ionescu@tankmuseum.test,+40-700-000-201
+4,Vlad Dumitrescu,MECHANIC,vlad.dumitrescu@tankmuseum.test,+40-700-000-202
+5,Radu Stan,MECHANIC,radu.stan@tankmuseum.test,+40-700-000-203
+6,Elena Petrescu,GUIDE,elena.petrescu@tankmuseum.test,+40-700-000-301
+7,Catalin Neagu,GUIDE,catalin.neagu@tankmuseum.test,+40-700-000-302
+8,Alexandra Ilie,SECURITY,alexandra.ilie@tankmuseum.test,+40-700-000-401
+9,Bogdan Pavel,SECURITY,bogdan.pavel@tankmuseum.test,+40-700-000-402
+10,Daniela Rusu,ADMIN,daniela.rusu@tankmuseum.test,+40-700-000-501
+11,Stefan Mocanu,ADMIN,stefan.mocanu@tankmuseum.test,+40-700-000-502
+12,Irina Georgescu,VOLUNTEER,irina.georgescu@tankmuseum.test,+40-700-000-601
+13,Teodor Lup,VOLUNTEER,teodor.lup@tankmuseum.test,+40-700-000-602
+14,Marian Oprea,MECHANIC,marian.oprea@tankmuseum.test,+40-700-000-204
+15,Simona Enache,GUIDE,simona.enache@tankmuseum.test,+40-700-000-303
